@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kadınlara Özel Namaz Defterim</title>
+<meta name="description" content="Döngüsünü bilen, onu suçlamayan bir namaz defteri. Namaz ve adet takibi.">
+<meta name="theme-color" content="#F4F1EB">
+<meta property="og:title" content="Kadınlara Özel Namaz Defterim">
+<meta property="og:description" content="Döngüsünü bilen, onu suçlamayan bir namaz defteri.">
+<meta property="og:locale" content="tr_TR">
+<link rel="icon" href="ikon.png">
+<link rel="apple-touch-icon" href="ikon.png">
+<link rel="preload" href="font/CaveatBrush.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <img class="st s1" src="sticker/seccade.svg" alt="">
+  <img class="st s2" src="sticker/cay.svg" alt="">
+  <img class="st s3" src="sticker/simit.svg" alt="">
+  <img class="st s4" src="sticker/nar.svg" alt="">
+  <img class="st s5" src="sticker/lale.svg" alt="">
+  <img class="st s6" src="sticker/kedi.svg" alt="">
+  <img class="st s7" src="sticker/kelebek.svg" alt="">
+
+  <h1><small>Kadınlara Özel</small>Namaz<br>Defterim</h1>
+  <button class="moon" id="moon" type="button" aria-describedby="moonHint">
+    <img src="sticker/hilal.svg" alt="Hilal" draggable="false">
+  </button>
+  <div class="swap" aria-live="polite">
+    <div class="before" id="moonHint">
+      <p class="hand big">Bir nefes al.</p>
+      <p class="soft">Parmağını hilale basılı tut.</p>
+    </div>
+    <blockquote class="after" id="ayah" hidden>
+      <p class="hand big">“Bilesiniz ki, kalpler ancak Allah'ı anmakla huzur bulur.”</p>
+      <cite>Ra'd, 13/28</cite>
+    </blockquote>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <p class="hand lead">Döngüsünü bilen, onu suçlamayan bir namaz defteri.</p>
+    <p class="pill">Yakında App Store'da</p>
+  </section>
+
+  <section class="pair">
+    <div class="art">
+      <svg id="ring" class="ring" viewBox="-150 -150 300 300" aria-hidden="true"></svg>
+      <p class="ringText"><b class="hand">Hepsi bir</b><span>ilerlemen bozulmaz</span></p>
+    </div>
+    <div>
+      <h2>Döngünü bilen bir namaz takibi</h2>
+      <p>Adetin başlayınca namaz takibin durur, ilerlemen bozulmaz. Bitince dönüşünde yanında oluruz.</p>
+    </div>
+  </section>
+
+  <section class="pair flip">
+    <div class="art">
+      <div class="board" id="board"></div>
+      <div class="tray" id="tray"></div>
+      <p class="hand say" id="say" aria-live="polite">buraya yapıştır!</p>
+    </div>
+    <div>
+      <h2>Kıldıkça defterin dolsun</h2>
+      <p>Her vakit bir sticker, beş vakit tamamlanınca bir sürpriz. Özel günlerinde zikirle kazanırsın. Kazandığın hiç eksilmez.</p>
+    </div>
+  </section>
+
+  <section class="cards">
+    <article style="--c:#9fdcf5;--r:-1deg"><img src="sticker/defter.svg" alt=""><div><h3>Namaz geçmişin</h3><p>Hangi gün hangi vakti kıldın, gör</p></div></article>
+    <article style="--c:#ffd43a;--r:.8deg"><img src="sticker/takvim.svg" alt=""><div><h3>Kaza sayacı</h3><p>Geçmiş bir günden vakit seç</p></div></article>
+    <article style="--c:#b6e34b;--r:-.6deg"><img src="sticker/saat.svg" alt=""><div><h3>Ana ekranında</h3><p>Sıradaki vakit ve kalan süre</p></div></article>
+  </section>
+
+  <section class="pair">
+    <div class="art beads"><img src="sticker/tesbih.svg" alt=""></div>
+    <div>
+      <h2>Uzakta olsanız da aynı zikirde</h2>
+      <p>Arkadaşlarınla ortak zikir çek, cüzleri paylaş, hatmi birlikte tamamla.</p>
+      <p class="soft">Kimin ne kadar okuduğu görünmez, yalnızca ortak ilerleme görünür.</p>
+    </div>
+  </section>
+
+  <section class="pair flip">
+    <div class="art lock"><img src="sticker/kilit.svg" alt=""><p class="hand">sadece senin</p></div>
+    <div>
+      <h2>Sana ait olan, sende kalır.</h2>
+      <p>Namaz ve adet kayıtların yalnızca telefonunda tutulur. Biz dahil kimse göremez.</p>
+      <p class="soft">Reklam ve takip aracı yok. İstediğin an hepsini silebilirsin.</p>
+    </div>
+  </section>
+
+  <section class="love">
+    <div class="couple">
+      <p class="hand l1">onun fikri!</p><p class="hand l2">ikimizin çayı</p>
+      <img src="sticker/cift.svg" alt="Çay içen bir çift">
+    </div>
+    <h2>Bu uygulamayı eşim için geliştirdim.</h2>
+    <p>Fikirleri ondan geldi, her aşamasını onunla şekillendirdik. Onun ihtiyacından doğdu, şimdi senin de yanında.</p>
+    <p><strong>Yalnızca kadınlara özel.</strong></p>
+    <p class="pill">Yakında App Store'da</p>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <h3>Dinî konularda</h3>
+    <p>Bu uygulama fetva vermez, kayıt tutar. Tereddüt ettiğinde Diyanet'in Alo 190 hattına, müftülüğüne veya güvendiğin bir hocaya danış.</p>
+  </div>
+  <div>
+    <h3>Sağlık konularında</h3>
+    <p>Tahminler tıbbi bilgi değildir ve korunma yöntemi olarak kullanılamaz. Adetin çok uzun, çok ağrılı veya alışılmadıksa doktoruna danış.</p>
+  </div>
+</footer>
+
+<script src="sayfa.js"></script>
+</body>
+</html>
